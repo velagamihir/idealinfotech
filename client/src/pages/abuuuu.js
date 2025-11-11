@@ -4,8 +4,11 @@ import Canvas from "./Canvas";
 import Menuu from "./Menuu";
 import Marquee from "./Marquee";
 import { Link } from "react-router-dom";
+import { useSwiperInit } from "../hooks/useSwiperInit";
 
 function About() {
+    useSwiperInit();
+  
     return (
         <Fragment>
             {/* Offcanvas Area Start */}
